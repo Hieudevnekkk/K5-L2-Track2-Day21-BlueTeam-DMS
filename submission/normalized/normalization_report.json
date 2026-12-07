@@ -1,0 +1,188 @@
+{
+  "clips": {
+    "g01-c1": {
+      "frames": 480,
+      "observed": 480,
+      "exports": [
+        "day21-g01-state-g01-c1.zip!annotations.xml"
+      ],
+      "task_id": null,
+      "segments": [],
+      "driver_id": "drv-g01",
+      "modality": "synthetic_rgb",
+      "scenario_tags": "fatigue"
+    },
+    "g01-c2": {
+      "frames": 480,
+      "observed": 472,
+      "exports": [
+        "day21-g01-state-g01-c2.zip!annotations.xml"
+      ],
+      "task_id": 42,
+      "segments": [
+        [
+          38,
+          0,
+          479
+        ]
+      ],
+      "driver_id": "drv-g01",
+      "modality": "simulated_gray",
+      "scenario_tags": "distraction"
+    },
+    "g01-c3": {
+      "frames": 480,
+      "observed": 480,
+      "exports": [
+        "day21-g01-state-g01-c3.zip!annotations.xml"
+      ],
+      "task_id": null,
+      "segments": [],
+      "driver_id": "drv-g01",
+      "modality": "synthetic_rgb",
+      "scenario_tags": "occlusion"
+    }
+  },
+  "image_tasks": [
+    {
+      "source": "day21-g01-landmark-g01-c1.zip!annotations.xml",
+      "task_id": null,
+      "job_id": 42,
+      "segments": [
+        [
+          42,
+          0,
+          3
+        ]
+      ],
+      "images": 4
+    },
+    {
+      "source": "day21-g01-landmark-g01-c2.zip!annotations.xml",
+      "task_id": 43,
+      "job_id": null,
+      "segments": [
+        [
+          39,
+          0,
+          3
+        ]
+      ],
+      "images": 4
+    },
+    {
+      "source": "day21-g01-landmark-g01-c3.zip!annotations.xml",
+      "task_id": null,
+      "job_id": 35,
+      "segments": [
+        [
+          35,
+          0,
+          3
+        ]
+      ],
+      "images": 4
+    }
+  ],
+  "tool": "dms_lab 1.1.0",
+  "guideline_version": "dms-lab-v1.1",
+  "config": "C:\\Users\\DELL INSPIRON 5420\\.gemini\\antigravity\\scratch\\Day21_BlueTeam\\K5-L2-Track2-Day21-BlueTeam-DMS-main\\config\\lab.yaml",
+  "schema_sha256": {
+    "taxonomy": "fc5e00b931a45aa2199c5e158bd8734f415e50337c225bab0ca303db5dc906aa",
+    "skeleton": "2432717682291199c4ccca8267427db2965f23f8a93298f582e71913e861c40f"
+  },
+  "manifest_dir": "C:\\Users\\DELL INSPIRON 5420\\.gemini\\antigravity\\scratch\\Day21_BlueTeam\\K5-L2-Track2-Day21-BlueTeam-DMS-main\\data\\manifests",
+  "manifest_sha256": {
+    "clips.csv": "68483fe04394573ff2a9e460780261712337c4229d5a1d4c944f45c561cafa82",
+    "frame_map.csv": "4dfaf2de2ee90d2b8f9766aaa50066b4665cc3c03f82cdcfa7cf00f6255bca8a",
+    "assignments.csv": "2be5503337a962b4bf8ddc6beb63854291af55852b3312dba8a495954d4bde77"
+  },
+  "inputs": [
+    {
+      "source": "day21-g01-landmark-g01-c1.zip!annotations.xml",
+      "sha256": "3bc0546ee654df98a802b8b520d67c21fe6d2f153396146f4b5d60b1b00fb4da",
+      "kind": "images",
+      "task_id": null,
+      "job_id": 42,
+      "task_name": "",
+      "frames": [
+        0,
+        3
+      ]
+    },
+    {
+      "source": "day21-g01-landmark-g01-c2.zip!annotations.xml",
+      "sha256": "45f167ade73255add2e525d2e549aa6865f8d713b28033c367fde99ae50eb2c1",
+      "kind": "images",
+      "task_id": 43,
+      "job_id": null,
+      "task_name": "day21-g01-landmark-g01-c2",
+      "frames": [
+        0,
+        3
+      ]
+    },
+    {
+      "source": "day21-g01-landmark-g01-c3.zip!annotations.xml",
+      "sha256": "2246c83dbeaf79eec94c29093f985438a8036d5c685bbf61d6fa07cd83be51fd",
+      "kind": "images",
+      "task_id": null,
+      "job_id": 35,
+      "task_name": "",
+      "frames": [
+        0,
+        3
+      ]
+    },
+    {
+      "source": "day21-g01-state-g01-c1.zip!annotations.xml",
+      "sha256": "7c700001405191877115caad4adfc8e8fb802e33c8b771fb6c291952fb738714",
+      "kind": "video",
+      "task_id": null,
+      "job_id": null,
+      "task_name": "day21-g01-state-g01-c1",
+      "frames": [
+        0,
+        479
+      ]
+    },
+    {
+      "source": "day21-g01-state-g01-c2.zip!annotations.xml",
+      "sha256": "e8d78d0a9470c66b21b21602b3ef99f722b21fed02ddd755a83fbe90242ba6c3",
+      "kind": "video",
+      "task_id": 42,
+      "job_id": null,
+      "task_name": "day21-g01-state-g01-c2",
+      "frames": [
+        0,
+        479
+      ]
+    },
+    {
+      "source": "day21-g01-state-g01-c3.zip!annotations.xml",
+      "sha256": "0fb3447a29019db4220a8bc04825803243afa64e95055d5569d6e2ff66c1f1c9",
+      "kind": "video",
+      "task_id": null,
+      "job_id": null,
+      "task_name": "day21-g01-state-g01-c3",
+      "frames": [
+        0,
+        479
+      ]
+    }
+  ],
+  "counts": {
+    "states": 1440,
+    "events": 4,
+    "unknown": 17,
+    "landmarks": 600,
+    "faces": 12
+  },
+  "issues": [],
+  "blocked": false,
+  "raw_exports_modified": false,
+  "not_exported": {
+    "clips": [],
+    "images": []
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "prefix": "day21-g01",
+  "projects": {
+    "day21-g01-state": 11,
+    "day21-g01-landmark": 12
+  },
+  "tasks": [
+    {
+      "name": "day21-g01-state-g01-c1-r2",
+      "project": "day21-g01-state",
+      "type": "state",
+      "clip_id": "g01-c1",
+      "files": [
+        "C:\\Users\\DELL INSPIRON 5420\\.gemini\\antigravity\\scratch\\Day21_BlueTeam\\K5-L2-Track2-Day21-BlueTeam-DMS-main\\data\\prepared\\g01-c1.mp4"
+      ],
+      "replica": 2,
+      "task_id": 65,
+      "project_id": 11,
+      "size": 480,
+      "jobs": [
+        {
+          "id": 58,
+          "start": 0,
+          "stop": 479,
+          "type": "annotation"
+        }
+      ],
+      "frame_names": []
+    },
+    {
+      "name": "day21-g01-landmark-g01-c1-r2",
+      "project": "day21-g01-landmark",
+      "type": "landmark",
+      "clip_id": "g01-c1",
+      "files": [
+        "C:\\Users\\DELL INSPIRON 5420\\.gemini\\antigravity\\scratch\\Day21_BlueTeam\\K5-L2-Track2-Day21-BlueTeam-DMS-main\\data\\prepared\\anchors\\g01-c1_f00024.png",
+        "C:\\Users\\DELL INSPIRON 5420\\.gemini\\antigravity\\scratch\\Day21_BlueTeam\\K5-L2-Track2-Day21-BlueTeam-DMS-main\\data\\prepared\\anchors\\g01-c1_f00143.png",
+        "C:\\Users\\DELL INSPIRON 5420\\.gemini\\antigravity\\scratch\\Day21_BlueTeam\\K5-L2-Track2-Day21-BlueTeam-DMS-main\\data\\prepared\\anchors\\g01-c1_f00292.png"
+      ],
+      "replica": 2,
+      "task_id": 66,
+      "project_id": 12,
+      "size": 3,
+      "jobs": [
+        {
+          "id": 59,
+          "start": 0,
+          "stop": 2,
+          "type": "annotation"
+        }
+      ],
+      "frame_names": [
+        "g01-c1_f00024.png",
+        "g01-c1_f00143.png",
+        "g01-c1_f00292.png"
+      ]
+    }
+  ],
+  "host": "http://localhost:8080",
+  "created_at": "2026-12-07T03:34:40+00:00",
+  "scope_marker": "day21-lab-scope"
+}

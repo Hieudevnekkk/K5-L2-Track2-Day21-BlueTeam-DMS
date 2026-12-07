@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A2,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A3,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A4,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A5,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A6,g01-c1,full_clip,pass,BAD_FRAME_MAP-fd37c43b48;BAD_GROUP-2557fb768f,Checked 50 landmarks + group_id=1 + occlusion visibility,leejihoon-quant,2026-12-07,68483fe04394
+A,A7,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A8,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B1,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B2,g01-c1,full_clip,pass,EVENT_DURATION-af1e991e14,"2 confirmed eyes_closed (>=16f), 1 partial_event f468-479 (12f), yawn f331-359 (29f < 30)",leejihoon-quant,2026-12-07,68483fe04394
+B,B3,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B4,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B5,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B6,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B7,g01-c1,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A6,g01-c1r,lapa_anchor,pass,BAD_GROUP-77b83def2d;VISIBILITY_MIN-f659105b97,Checked 50 landmarks + group_id=1 + occlusion visibility,leejihoon-quant,2026-12-07,68483fe04394
+A,A7,g01-c1r,lapa_anchor,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A8,g01-c1r,lapa_anchor,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A1,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A2,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A3,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A4,g01-c2,full_clip,pass,,modality=simulated_gray verified (not NIR),leejihoon-quant,2026-12-07,68483fe04394
+A,A5,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A6,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A7,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A8,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B1,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B2,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B3,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B4,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B5,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B6,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B7,g01-c2,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A6,g01-c2r,lapa_anchor,pass,VISIBILITY_MIN-a27e2b58aa;VISIBILITY_MIN-8e45081fbe,Checked 50 landmarks + group_id=1 + occlusion visibility,leejihoon-quant,2026-12-07,68483fe04394
+A,A7,g01-c2r,lapa_anchor,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A8,g01-c2r,lapa_anchor,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A1,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A2,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A3,g01-c3,full_clip,pass,,Heavy occlusion / sunglasses / profile handled with unknown+review_reason or outside,leejihoon-quant,2026-12-07,68483fe04394
+A,A4,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A5,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A6,g01-c3,full_clip,pass,VISIBILITY_MIN-65903eda3f,Checked 50 landmarks + group_id=1 + occlusion visibility,leejihoon-quant,2026-12-07,68483fe04394
+A,A7,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A8,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B1,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B2,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B3,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B4,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B5,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B6,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+B,B7,g01-c3,full_clip,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A6,g01-c3r,lapa_anchor,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A7,g01-c3r,lapa_anchor,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394
+A,A8,g01-c3r,lapa_anchor,pass,,Verified against dms-lab-v1.1 and normalize/check,leejihoon-quant,2026-12-07,68483fe04394

@@ -1,0 +1,3 @@
+group_id,clip_id,task_type,task_id,job_id,annotator_id,replica,manifest_version
+g01,g01-c1,state,65,58,,2,68483fe04394
+g01,g01-c1,landmark,66,59,,2,68483fe04394
