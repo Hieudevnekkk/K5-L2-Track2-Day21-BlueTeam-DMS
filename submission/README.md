@@ -23,12 +23,13 @@ python -m dms_lab qc --input qc/qc_after.yaml --before qc/qc_before.yaml --out q
 ```
 
 ## Team Contributions
-| Member | Role | Assigned Clips / Tasks |
-| :--- | :--- | :--- |
-| Member 1 (`annotator-c1`) | Primary Annotator | `g01-c1` state track (480f) + `g01-c1` / `g01-c1r` landmarks (4 images) |
-| Member 2 (`annotator-c2`) | Primary Annotator | `g01-c2` state track (480f, `simulated_gray`) + `g01-c2` / `g01-c2r` landmarks (4 images) |
-| Member 3 (`annotator-c3`) | Primary Annotator | `g01-c3` state track (480f, `occlusion`) + `g01-c3` / `g01-c3r` landmarks (4 images) |
-| `leejihoon-quant` (Member 4) | Overlap Annotator & QC Lead | `g01-c1-r2` overlap (state + landmark), `normalize`/`check`/`compare`/`qc`, XML & rule fixes, `review_log.csv`, `qc_form.csv`, `report.md` |
+| Member | Student ID | Email | Role | Assigned Clips / Tasks |
+| :--- | :--- | :--- | :--- | :--- |
+| VI THANH ĐỨC | `2A202603051` | `26ai.ducvt2@vinuni.edu.vn` | Primary Annotator | `g01-c1` state track (480f) + `g01-c1` / `g01-c1r` landmarks (4 images) |
+| PHẠM TIẾN DŨNG | `2A202603061` | `26ai.dungpt3@vinuni.edu.vn` | Primary Annotator | `g01-c2` state track (480f, `simulated_gray`) + `g01-c2` / `g01-c2r` landmarks (4 images) |
+| DƯƠNG QUANG CHUNG | `2A202603217` | `26ai.chungdq@vinuni.edu.vn` | Primary Annotator | `g01-c3` state track (480f, `occlusion`) + `g01-c3` / `g01-c3r` landmarks (4 images) |
+| NGUYỄN HOÀN THIỆN (`leejihoon-quant`) | `2A202603123` | `26ai.thiennh@vinuni.edu.vn` | Overlap Annotator & QC Lead | `g01-c1-r2` overlap (state + landmark), `normalize`/`check`/`compare`/`qc`, XML & rule fixes, `review_log.csv`, `qc_form.csv`, `report.md` |
+| NGUYỄN MINH HIẾU | `2A202603091` | `26ai.hieunm11@vinuni.edu.vn` | Repo & Team Coordinator | Repository coordination, review & integration (`Hieudevnekkk/K5-L2-Track2-Day21-BlueTeam-DMS`) |
 
 ## Privacy & Media Compliance
 - All `<owner>` and `<assignee>` PII tags were stripped from every `annotations.xml` inside `exports/{before,after,overlap}/`.

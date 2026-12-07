@@ -2,6 +2,12 @@
 
 ## 1. Phạm vi & Dữ liệu kiểm tra
 - **Nhóm:** `g01` (`BlueTeam`, `driver_id = drv-g01`)
+- **Thành viên:**
+  - VI THANH ĐỨC (`2A202603051` — `26ai.ducvt2@vinuni.edu.vn`)
+  - PHẠM TIẾN DŨNG (`2A202603061` — `26ai.dungpt3@vinuni.edu.vn`)
+  - NGUYỄN HOÀN THIỆN (`2A202603123` — `26ai.thiennh@vinuni.edu.vn`)
+  - NGUYỄN MINH HIẾU (`2A202603091` — `26ai.hieunm11@vinuni.edu.vn`)
+  - DƯƠNG QUANG CHUNG (`2A202603217` — `26ai.chungdq@vinuni.edu.vn`)
 - **Video clips (480 frames @ 30fps mỗi clip, tổng 1,440 frames):**
   - `g01-c1` (`synthetic_rgb`, `fatigue`)
   - `g01-c2` (`simulated_gray`, `distraction`)
