@@ -55,11 +55,31 @@
 
 ---
 
-## 4. Quyết định QC (`qc_summary.json`)
+## 4. Ca khó & Cách phân xử (Adjudication)
+1. **Nhắm mắt bất đối xứng (`g01-c1` `f140..147`):** `eye_left=closed`, `eye_right=open` → phân xử giữ `eye=unknown`, `review_reason=asymmetric`, `can_review=true`.
+2. **Sự kiện cận ngưỡng / bị cắt biên (`g01-c1`):**
+   - Nhắm mắt ngắn `f193..195` (3 frames `< 16`) và ngáp `f331..359` (29 frames `< 30`) → giữ trạng thái `closed` / `yawn`, đặt `*_event=false` đúng ngưỡng `@30fps`.
+   - Nhắm mắt cuối clip `f468..479` (12 frames, `partial_end=1`) → không tính positive tự động; đánh `review_reason=partial_event`, `can_review=true`, `status=pending`.
+3. **Bất đồng thuận `gaze` khi nhắm mắt (`g01-c1` vs `g01-c1-r2`):** Annotator chính giữ `gaze=road` theo hướng đầu/mặt trước đó, trong khi overlap đánh `gaze=unknown` trên 42 frames nhắm mắt; phân xử thống nhất theo hướng dẫn cho tập `after` và ghi nhận khác biệt ở `agreement.json`.
+4. **Che khuất nặng & giả lập xám (`g01-c2`, `g01-c2r`, `g01-c3`):**
+   - `g01-c2` giữ nguyên `modality=simulated_gray` (không gán nhầm thành `nir`).
+   - `g01-c3` `f15..29` đặt `review_reason=occlusion`, `can_review=true`; `g01-c3_f00095.png` (`songmui` còn 1 điểm visible) và `g01-c2r` (4 cụm mắt/lông mày bị che) đều được reviewer xác nhận hợp lệ trong `review_log.csv`.
+
+---
+
+## 5. Quyết định QC (`qc_summary.json`)
 - **Before:** **`Hold`** — do còn blocker `BAD_FRAME_MAP` chưa xử lý và lỗi hệ thống `BAD_GROUP` (`200 / 600 = 33.3%` điểm landmark).
 - **After:** **`Release`** — toàn bộ các lớp đều đạt tỷ lệ lỗi xác nhận `0.0%` (`<= 5%`), không còn blocker/error/systemic issue, review hoàn tất:
   - `A_state_frames`: `0 / 1,432` (`0.0%`)
   - `A_landmark_points`: `0 / 600` (`0.0%`)
   - `B_events`: `0 / 4` (`0.0%`)
+
+---
+
+## 6. Phân tích Hạn chế (Limitations)
+1. **Phạm vi mẫu & overlap còn hẹp:** Bộ kiểm tra chỉ gồm 3 clip (1,440 frames) và 12 ảnh anchor; overlap (`r2`) mới thực hiện trên `g01-c1` (480 frames + 3 ảnh anchor video), chưa có overlap cho `g01-c2`, `g01-c3` và ảnh thật LaPa `g01-c1r`.
+2. **Khoảng cách miền dữ liệu (`synthetic` vs thực tế):** 3 video chính là `synthetic_rgb` / `simulated_gray`, chưa phản ánh đầy đủ nhiễu cảm biến hồng ngoại (NIR) thực tế trong cabin.
+3. **Độ lệch quy ước `gaze` khi nhắm mắt:** Sự khác biệt `road` vs `unknown` ở 42 frames làm `frame_error_rate = 0.0875` và `cohen_kappa = 0.0` cho `gaze` (do phân bố lớp lệch mạnh về `road`).
+4. **Chưa có Gold Standard độc lập:** `compare --intersect` chỉ đo mức độ đồng thuận giữa hai annotator (**agreement**), không phải độ chính xác tuyệt đối (**accuracy**).
 
 > *Lưu ý: Quyết định QC chỉ áp dụng cho tập mẫu đã kiểm tra trong bài lab; không phải tuyên bố đánh giá sản phẩm hay chứng nhận Euro NCAP.*
